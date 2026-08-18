@@ -1,0 +1,5446 @@
+{
+  "courses": {
+    "BACSE102": {
+      "code": "BACSE102",
+      "title": "Problem Solving Using Java",
+      "category": "UCC",
+      "type": "normal",
+      "faculty": [
+        {
+          "name": "ANUSOOYA G",
+          "theory": "",
+          "lab": "L31+L32+L49+L50",
+          "fac_id": 50408,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "L31",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "L32",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "L49",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P9",
+              "slot": "L50",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L31",
+            "L32",
+            "L49",
+            "L50"
+          ],
+          "color": "green",
+          "deduction_category": "Institutional Veteran (Predictable)"
+        },
+        {
+          "name": "RADHA R",
+          "theory": "",
+          "lab": "L31+L32+L49+L50",
+          "fac_id": 51754,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "L31",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "L32",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "L49",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P9",
+              "slot": "L50",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L31",
+            "L32",
+            "L49",
+            "L50"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar"
+        },
+        {
+          "name": "JOSHAN",
+          "theory": "",
+          "lab": "L31+L32+L49+L50",
+          "fac_id": 52295,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "L31",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "L32",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "L49",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P9",
+              "slot": "L50",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L31",
+            "L32",
+            "L49",
+            "L50"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MANSOOR HUSSAIN D",
+          "theory": "",
+          "lab": "L31+L32+L49+L50",
+          "fac_id": 52325,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "L31",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "L32",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "L49",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P9",
+              "slot": "L50",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L31",
+            "L32",
+            "L49",
+            "L50"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "DINAKARAN M",
+          "theory": "",
+          "lab": "L31+L32+L49+L50",
+          "fac_id": 52343,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "L31",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "L32",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "L49",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P9",
+              "slot": "L50",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L31",
+            "L32",
+            "L49",
+            "L50"
+          ],
+          "color": "yellow",
+          "deduction_category": "Highly Qualified Scholar"
+        },
+        {
+          "name": "PALANI THANARAJ K",
+          "theory": "",
+          "lab": "L31+L32+L49+L50",
+          "fac_id": 53025,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "L31",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "L32",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "L49",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P9",
+              "slot": "L50",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L31",
+            "L32",
+            "L49",
+            "L50"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "KABILAN K",
+          "theory": "",
+          "lab": "L31+L32+L49+L50",
+          "fac_id": 53126,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "L31",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "L32",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "L49",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P9",
+              "slot": "L50",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L31",
+            "L32",
+            "L49",
+            "L50"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MARIMUTHU M",
+          "theory": "",
+          "lab": "L45+L46+L51+L52",
+          "fac_id": 53166,
+          "occupied": [
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "L45",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P11",
+              "slot": "L46",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "L51",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "L52",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L45",
+            "L46",
+            "L51",
+            "L52"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "JANAKI MEENA M",
+          "theory": "",
+          "lab": "L51+L52+L55+L56",
+          "fac_id": 50616,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "L51",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "L52",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "L55",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P9",
+              "slot": "L56",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L51",
+            "L52",
+            "L55",
+            "L56"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        },
+        {
+          "name": "INDRA PRIYADHARSHINI",
+          "theory": "",
+          "lab": "L51+L52+L55+L56",
+          "fac_id": 52208,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "L51",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "L52",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "L55",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P9",
+              "slot": "L56",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L51",
+            "L52",
+            "L55",
+            "L56"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "LEKSHMI K",
+          "theory": "",
+          "lab": "L51+L52+L55+L56",
+          "fac_id": 53343,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "L51",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "L52",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "L55",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P9",
+              "slot": "L56",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L51",
+            "L52",
+            "L55",
+            "L56"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SRINIVASAN B",
+          "theory": "",
+          "lab": "L51+L52+L55+L56",
+          "fac_id": 54517,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "L51",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "L52",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "L55",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P9",
+              "slot": "L56",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L51",
+            "L52",
+            "L55",
+            "L56"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "PRADEEP K",
+          "theory": "",
+          "lab": "L1+L2+L19+L20",
+          "fac_id": 51748,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "L1",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "L2",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "L19",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P2",
+              "slot": "L20",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L1",
+            "L2",
+            "L19",
+            "L20"
+          ],
+          "color": "yellow",
+          "deduction_category": "Balanced Academic"
+        },
+        {
+          "name": "KANNIGA DEVI R",
+          "theory": "",
+          "lab": "L1+L2+L19+L20",
+          "fac_id": 53080,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "L1",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "L2",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "L19",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P2",
+              "slot": "L20",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L1",
+            "L2",
+            "L19",
+            "L20"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MANSOOR HUSSAIN D",
+          "theory": "",
+          "lab": "L1+L2+L27+L28",
+          "fac_id": 52325,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "L1",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "L2",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P3",
+              "slot": "L27",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "L28",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L1",
+            "L2",
+            "L27",
+            "L28"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "KARTHIKEYAN N",
+          "theory": "",
+          "lab": "L1+L2+L27+L28",
+          "fac_id": 53112,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "L1",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "L2",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P3",
+              "slot": "L27",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "L28",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L1",
+            "L2",
+            "L27",
+            "L28"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SARAVANAN P",
+          "theory": "",
+          "lab": "L1+L2+L27+L28",
+          "fac_id": 53157,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "L1",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "L2",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P3",
+              "slot": "L27",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "L28",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L1",
+            "L2",
+            "L27",
+            "L28"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "INDRA PRIYADHARSHINI",
+          "theory": "",
+          "lab": "L1+L2+L9+L10",
+          "fac_id": 52208,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "L1",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "L2",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "L9",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P4",
+              "slot": "L10",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L1",
+            "L2",
+            "L9",
+            "L10"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "PALANI THANARAJ K",
+          "theory": "",
+          "lab": "L1+L2+L9+L10",
+          "fac_id": 53025,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "L1",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "L2",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "L9",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P4",
+              "slot": "L10",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L1",
+            "L2",
+            "L9",
+            "L10"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SENTHIL PRAKASH P N",
+          "theory": "",
+          "lab": "L1+L2+L9+L10",
+          "fac_id": 53073,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "L1",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "L2",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "L9",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P4",
+              "slot": "L10",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L1",
+            "L2",
+            "L9",
+            "L10"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "LEKSHMI K",
+          "theory": "",
+          "lab": "L1+L2+L9+L10",
+          "fac_id": 53343,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "L1",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "L2",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "L9",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P4",
+              "slot": "L10",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L1",
+            "L2",
+            "L9",
+            "L10"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "JAI VINITA L",
+          "theory": "",
+          "lab": "L1+L2+L9+L10",
+          "fac_id": 53626,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "L1",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "L2",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "L9",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P4",
+              "slot": "L10",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L1",
+            "L2",
+            "L9",
+            "L10"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "DOMINIC SAVIO M",
+          "theory": "",
+          "lab": "L9+L10+L19+L20",
+          "fac_id": 52610,
+          "occupied": [
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "L9",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P4",
+              "slot": "L10",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "L19",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P2",
+              "slot": "L20",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L9",
+            "L10",
+            "L19",
+            "L20"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SARAVANAN P",
+          "theory": "",
+          "lab": "L9+L10+L19+L20",
+          "fac_id": 53157,
+          "occupied": [
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "L9",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P4",
+              "slot": "L10",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "L19",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P2",
+              "slot": "L20",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L9",
+            "L10",
+            "L19",
+            "L20"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "ANUSOOYA G",
+          "theory": "",
+          "lab": "L9+L10+L27+L28",
+          "fac_id": 50408,
+          "occupied": [
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "L9",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P4",
+              "slot": "L10",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P3",
+              "slot": "L27",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "L28",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "L9",
+            "L10",
+            "L27",
+            "L28"
+          ],
+          "color": "green",
+          "deduction_category": "Institutional Veteran (Predictable)"
+        }
+      ]
+    },
+    "BACSE201": {
+      "code": "BACSE201",
+      "title": "Models of Computation",
+      "category": "PCC",
+      "type": "normal",
+      "faculty": [
+        {
+          "name": "SUGANYA G",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 50438,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        },
+        {
+          "name": "SURESHKUMAR WI",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 52304,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "KIRUTHIKA",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 52312,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MODIGARI NARENDRA",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 52322,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "AMUTHA S",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 52335,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SUBITHA D",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 53124,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "KAVITHA J C",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 53127,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "PADMA J",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 53408,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SHREE PRAKASH",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 53567,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "DEVI K",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 53617,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MADURA MEENAKSHI R",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 53696,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "LAKSHMANAN K",
+          "theory": "A1+TA1+TAA1",
+          "lab": "",
+          "fac_id": 54758,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P1",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "A1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P5",
+              "slot": "TA1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "TAA1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A1",
+            "TA1",
+            "TAA1"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar"
+        },
+        {
+          "name": "SATHYARAJASEKARAN K",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 50185,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Institutional Veteran (Predictable)"
+        },
+        {
+          "name": "RENJITH",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 52288,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SURESHKUMAR WI",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 52304,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "KIRUTHIKA",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 52312,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MODIGARI NARENDRA",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 52322,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "AMUTHA S",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 52335,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SUBITHA D",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 53124,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "KAVITHA J C",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 53127,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SARAVANAN P",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 53157,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "PADMA J",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 53408,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SHREE PRAKASH",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 53567,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MADURA MEENAKSHI R",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 53696,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "LAKSHMANAN K",
+          "theory": "A2+TA2+TAA2",
+          "lab": "",
+          "fac_id": 54758,
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P8",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P10",
+              "slot": "A2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P12",
+              "slot": "TA2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "TAA2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "A2",
+            "TA2",
+            "TAA2"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar"
+        }
+      ]
+    },
+    "BACSE202": {
+      "code": "BACSE202",
+      "title": "Database Systems",
+      "category": "PCC",
+      "type": "normal",
+      "faculty": [
+        {
+          "name": "S.A.SAJIDHA",
+          "theory": "D1+TD1",
+          "lab": "L29+L30",
+          "fac_id": 50063,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "L29",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P6",
+              "slot": "L30",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L29",
+            "L30"
+          ],
+          "color": "green",
+          "deduction_category": "Institutional Veteran (Predictable)"
+        },
+        {
+          "name": "GEETHA S",
+          "theory": "D1+TD1",
+          "lab": "L29+L30",
+          "fac_id": 50587,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "L29",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P6",
+              "slot": "L30",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L29",
+            "L30"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        },
+        {
+          "name": "M. BRAVEEN",
+          "theory": "D1+TD1",
+          "lab": "L37+L38",
+          "fac_id": 51327,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P8",
+              "slot": "L37",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "L38",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L37",
+            "L38"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "BHUVANESWARI",
+          "theory": "D1+TD1",
+          "lab": "L37+L38",
+          "fac_id": 51347,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P8",
+              "slot": "L37",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "L38",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L37",
+            "L38"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "A SWAMINATHAN",
+          "theory": "D1+TD1",
+          "lab": "L39+L40",
+          "fac_id": 51669,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "L39",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P11",
+              "slot": "L40",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L39",
+            "L40"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "BRINDHA",
+          "theory": "D1+TD1",
+          "lab": "L37+L38",
+          "fac_id": 52284,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P8",
+              "slot": "L37",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "L38",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L37",
+            "L38"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "JOE DHANITH",
+          "theory": "D1+TD1",
+          "lab": "L39+L40",
+          "fac_id": 52299,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "L39",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P11",
+              "slot": "L40",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L39",
+            "L40"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "REENA ROY R",
+          "theory": "D1+TD1",
+          "lab": "L39+L40",
+          "fac_id": 52303,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "L39",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P11",
+              "slot": "L40",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L39",
+            "L40"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SOBITHA AHILA S",
+          "theory": "D1+TD1",
+          "lab": "L39+L40",
+          "fac_id": 52859,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "L39",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P11",
+              "slot": "L40",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L39",
+            "L40"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MALATHI D",
+          "theory": "D1+TD1",
+          "lab": "L39+L40",
+          "fac_id": 53036,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "L39",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P11",
+              "slot": "L40",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L39",
+            "L40"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "RAMA PARVATHY L",
+          "theory": "D1+TD1",
+          "lab": "L29+L30",
+          "fac_id": 53154,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P5",
+              "slot": "L29",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P6",
+              "slot": "L30",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L29",
+            "L30"
+          ],
+          "color": "yellow",
+          "deduction_category": "Highly Qualified Scholar"
+        },
+        {
+          "name": "SHARMILADEVI S",
+          "theory": "D1+TD1",
+          "lab": "L37+L38",
+          "fac_id": 53545,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P1",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P2",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P3",
+              "slot": "D1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P4",
+              "slot": "TD1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P8",
+              "slot": "L37",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "L38",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D1",
+            "TD1",
+            "L37",
+            "L38"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "A SWAMINATHAN",
+          "theory": "D2+TD2",
+          "lab": "L25+L26",
+          "fac_id": 51669,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "L25",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P2",
+              "slot": "L26",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L25",
+            "L26"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "JOE DHANITH",
+          "theory": "D2+TD2",
+          "lab": "L25+L26",
+          "fac_id": 52299,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "L25",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P2",
+              "slot": "L26",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L25",
+            "L26"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "REENA ROY R",
+          "theory": "D2+TD2",
+          "lab": "L25+L26",
+          "fac_id": 52303,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "L25",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P2",
+              "slot": "L26",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L25",
+            "L26"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SOBITHA AHILA S",
+          "theory": "D2+TD2",
+          "lab": "L25+L26",
+          "fac_id": 52859,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "L25",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P2",
+              "slot": "L26",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L25",
+            "L26"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MALATHI D",
+          "theory": "D2+TD2",
+          "lab": "L25+L26",
+          "fac_id": 53036,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "L25",
+              "kind": "lab"
+            },
+            {
+              "day": "FRI",
+              "period": "P2",
+              "slot": "L26",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L25",
+            "L26"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SAHAYA BENI PRATHIBA B",
+          "theory": "D2+TD2",
+          "lab": "L7+L8",
+          "fac_id": 52245,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P1",
+              "slot": "L7",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "L8",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L7",
+            "L8"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "BRINDHA",
+          "theory": "D2+TD2",
+          "lab": "L7+L8",
+          "fac_id": 52284,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P1",
+              "slot": "L7",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "L8",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L7",
+            "L8"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SHARMILADEVI S",
+          "theory": "D2+TD2",
+          "lab": "L7+L8",
+          "fac_id": 53545,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P1",
+              "slot": "L7",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "L8",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L7",
+            "L8"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "S.A.SAJIDHA",
+          "theory": "D2+TD2",
+          "lab": "L7+L8",
+          "fac_id": 50063,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P1",
+              "slot": "L7",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "L8",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L7",
+            "L8"
+          ],
+          "color": "green",
+          "deduction_category": "Institutional Veteran (Predictable)"
+        },
+        {
+          "name": "SIVABALAKRISHNAN M",
+          "theory": "D2+TD2",
+          "lab": "L7+L8",
+          "fac_id": 50398,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P1",
+              "slot": "L7",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "L8",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L7",
+            "L8"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        },
+        {
+          "name": "M. BRAVEEN",
+          "theory": "D2+TD2",
+          "lab": "L7+L8",
+          "fac_id": 51327,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P1",
+              "slot": "L7",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "L8",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L7",
+            "L8"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "BHUVANESWARI",
+          "theory": "D2+TD2",
+          "lab": "L7+L8",
+          "fac_id": 51347,
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P1",
+              "slot": "L7",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "L8",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L7",
+            "L8"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "VISWANATHAN V",
+          "theory": "D2+TD2",
+          "lab": "L7+L8",
+          "fac_id": "CSAB1",
+          "occupied": [
+            {
+              "day": "THU",
+              "period": "P8",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "D2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P11",
+              "slot": "TD2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P1",
+              "slot": "L7",
+              "kind": "lab"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "L8",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "D2",
+            "TD2",
+            "L7",
+            "L8"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        }
+      ]
+    },
+    "BACSE106": {
+      "code": "BACSE106",
+      "title": "Operating Systems",
+      "category": "PCC",
+      "type": "normal",
+      "faculty": [
+        {
+          "name": "SHOLA USHA RANI",
+          "theory": "E1+TE1",
+          "lab": "L33+L34",
+          "fac_id": 50432,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P10",
+              "slot": "L33",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P11",
+              "slot": "L34",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L33",
+            "L34"
+          ],
+          "color": "green",
+          "deduction_category": "Institutional Veteran (Predictable)"
+        },
+        {
+          "name": "SANKARI M",
+          "theory": "E1+TE1",
+          "lab": "L33+L34",
+          "fac_id": 54183,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P10",
+              "slot": "L33",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P11",
+              "slot": "L34",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L33",
+            "L34"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "RAVICHANDRAN M",
+          "theory": "E1+TE1",
+          "lab": "L33+L34",
+          "fac_id": 54789,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P10",
+              "slot": "L33",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P11",
+              "slot": "L34",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L33",
+            "L34"
+          ],
+          "color": "yellow",
+          "deduction_category": "Balanced Academic"
+        },
+        {
+          "name": "THOMAS ABRAHAM J V",
+          "theory": "E1+TE1",
+          "lab": "L33+L34",
+          "fac_id": 50177,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P10",
+              "slot": "L33",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P11",
+              "slot": "L34",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L33",
+            "L34"
+          ],
+          "color": "green",
+          "deduction_category": "Institutional Veteran (Predictable)"
+        },
+        {
+          "name": "S A AMUTHA JEEVAKUMARI",
+          "theory": "E1+TE1",
+          "lab": "L33+L34",
+          "fac_id": 52273,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P10",
+              "slot": "L33",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P11",
+              "slot": "L34",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L33",
+            "L34"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MENAKA PUSHPA A",
+          "theory": "E1+TE1",
+          "lab": "L33+L34",
+          "fac_id": 51656,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P10",
+              "slot": "L33",
+              "kind": "lab"
+            },
+            {
+              "day": "MON",
+              "period": "P11",
+              "slot": "L34",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L33",
+            "L34"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar"
+        },
+        {
+          "name": "SIVAGAMI   M",
+          "theory": "E1+TE1",
+          "lab": "L43+L44",
+          "fac_id": 50007,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P8",
+              "slot": "L43",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "L44",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L43",
+            "L44"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        },
+        {
+          "name": "RAJALAKSHMI R",
+          "theory": "E1+TE1",
+          "lab": "L43+L44",
+          "fac_id": 50879,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P8",
+              "slot": "L43",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "L44",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L43",
+            "L44"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        },
+        {
+          "name": "V. MUTHUMANIKANDAN",
+          "theory": "E1+TE1",
+          "lab": "L43+L44",
+          "fac_id": 51328,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P8",
+              "slot": "L43",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "L44",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L43",
+            "L44"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "RABINDRA KUMAR SINGH",
+          "theory": "E1+TE1",
+          "lab": "L43+L44",
+          "fac_id": 50391,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P8",
+              "slot": "L43",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "L44",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L43",
+            "L44"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        },
+        {
+          "name": "SHYAMALA L",
+          "theory": "E1+TE1",
+          "lab": "L43+L44",
+          "fac_id": 50918,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P8",
+              "slot": "L43",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "L44",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L43",
+            "L44"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        },
+        {
+          "name": "MONICA",
+          "theory": "E1+TE1",
+          "lab": "L43+L44",
+          "fac_id": 52283,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P1",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P2",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "E1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P5",
+              "slot": "TE1",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P8",
+              "slot": "L43",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P9",
+              "slot": "L44",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E1",
+            "TE1",
+            "L43",
+            "L44"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SUDHA",
+          "theory": "E2+TE2",
+          "lab": "L13+L14",
+          "fac_id": 51948,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P1",
+              "slot": "L13",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "L14",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L13",
+            "L14"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "S A AMUTHA JEEVAKUMARI",
+          "theory": "E2+TE2",
+          "lab": "L13+L14",
+          "fac_id": 52273,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P1",
+              "slot": "L13",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "L14",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L13",
+            "L14"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SHOLA USHA RANI",
+          "theory": "E2+TE2",
+          "lab": "L13+L14",
+          "fac_id": 50432,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P1",
+              "slot": "L13",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "L14",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L13",
+            "L14"
+          ],
+          "color": "green",
+          "deduction_category": "Institutional Veteran (Predictable)"
+        },
+        {
+          "name": "MENAKA PUSHPA A",
+          "theory": "E2+TE2",
+          "lab": "L13+L14",
+          "fac_id": 51656,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P1",
+              "slot": "L13",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "L14",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L13",
+            "L14"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar"
+        },
+        {
+          "name": "SANKARI M",
+          "theory": "E2+TE2",
+          "lab": "L13+L14",
+          "fac_id": 54183,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P1",
+              "slot": "L13",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "L14",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L13",
+            "L14"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "RAVICHANDRAN M",
+          "theory": "E2+TE2",
+          "lab": "L13+L14",
+          "fac_id": 54789,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P1",
+              "slot": "L13",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P2",
+              "slot": "L14",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L13",
+            "L14"
+          ],
+          "color": "yellow",
+          "deduction_category": "Balanced Academic"
+        },
+        {
+          "name": "SIVAGAMI   M",
+          "theory": "E2+TE2",
+          "lab": "L15+L16",
+          "fac_id": 50007,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "L15",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P4",
+              "slot": "L16",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L15",
+            "L16"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        },
+        {
+          "name": "RABINDRA KUMAR SINGH",
+          "theory": "E2+TE2",
+          "lab": "L15+L16",
+          "fac_id": 50391,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "L15",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P4",
+              "slot": "L16",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L15",
+            "L16"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        },
+        {
+          "name": "MONICA",
+          "theory": "E2+TE2",
+          "lab": "L15+L16",
+          "fac_id": 52283,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P3",
+              "slot": "L15",
+              "kind": "lab"
+            },
+            {
+              "day": "WED",
+              "period": "P4",
+              "slot": "L16",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L15",
+            "L16"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SK AYESHA",
+          "theory": "E2+TE2",
+          "lab": "L21+L22",
+          "fac_id": 51339,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "L21",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P4",
+              "slot": "L22",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L21",
+            "L22"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SANDEEP KUMAR SATAPATHY",
+          "theory": "E2+TE2",
+          "lab": "L21+L22",
+          "fac_id": 51673,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "L21",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P4",
+              "slot": "L22",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L21",
+            "L22"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MERCY RAJASELVI BEAULAH P",
+          "theory": "E2+TE2",
+          "lab": "L21+L22",
+          "fac_id": 52262,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "L21",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P4",
+              "slot": "L22",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L21",
+            "L22"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "RAJAKUMAR R",
+          "theory": "E2+TE2",
+          "lab": "L21+L22",
+          "fac_id": 53091,
+          "occupied": [
+            {
+              "day": "FRI",
+              "period": "P8",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "TUE",
+              "period": "P9",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "E2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P12",
+              "slot": "TE2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P3",
+              "slot": "L21",
+              "kind": "lab"
+            },
+            {
+              "day": "THU",
+              "period": "P4",
+              "slot": "L22",
+              "kind": "lab"
+            }
+          ],
+          "all_slots": [
+            "E2",
+            "TE2",
+            "L21",
+            "L22"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        }
+      ]
+    },
+    "BACSE344": {
+      "code": "BACSE344",
+      "title": "Cloud Computing and Applications : Cloud Infrastructure and Architecture",
+      "category": "OEC",
+      "type": "normal",
+      "faculty": [
+        {
+          "name": "ABDUL QUADIR MD",
+          "theory": "C1+TC1+TCC1",
+          "lab": "",
+          "fac_id": 50386,
+          "occupied": [
+            {
+              "day": "WED",
+              "period": "P1",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P2",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P3",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P4",
+              "slot": "TC1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P6",
+              "slot": "TCC1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "C1",
+            "TC1",
+            "TCC1"
+          ],
+          "color": "green",
+          "deduction_category": "Institutional Veteran (Predictable)"
+        },
+        {
+          "name": "ANANDAN P",
+          "theory": "C1+TC1+TCC1",
+          "lab": "",
+          "fac_id": 52337,
+          "occupied": [
+            {
+              "day": "WED",
+              "period": "P1",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P2",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P3",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P4",
+              "slot": "TC1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P6",
+              "slot": "TCC1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "C1",
+            "TC1",
+            "TCC1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "SANDOSH",
+          "theory": "C1+TC1+TCC1",
+          "lab": "",
+          "fac_id": 52285,
+          "occupied": [
+            {
+              "day": "WED",
+              "period": "P1",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P2",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P3",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P4",
+              "slot": "TC1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P6",
+              "slot": "TCC1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "C1",
+            "TC1",
+            "TCC1"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "BHULAKSHMI BONTHU",
+          "theory": "C1+TC1+TCC1",
+          "lab": "",
+          "fac_id": 54776,
+          "occupied": [
+            {
+              "day": "WED",
+              "period": "P1",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P2",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P3",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P4",
+              "slot": "TC1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P6",
+              "slot": "TCC1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "C1",
+            "TC1",
+            "TCC1"
+          ],
+          "color": "yellow",
+          "deduction_category": "Balanced Academic"
+        },
+        {
+          "name": "MEIGNANAMOORTHI D",
+          "theory": "C1+TC1+TCC1",
+          "lab": "",
+          "fac_id": 54786,
+          "occupied": [
+            {
+              "day": "WED",
+              "period": "P1",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P2",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P3",
+              "slot": "C1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P4",
+              "slot": "TC1",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P6",
+              "slot": "TCC1",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "C1",
+            "TC1",
+            "TCC1"
+          ],
+          "color": "yellow",
+          "deduction_category": "Balanced Academic"
+        },
+        {
+          "name": "PRASSANNA J",
+          "theory": "C2+TC2+TCC2",
+          "lab": "",
+          "fac_id": 50417,
+          "occupied": [
+            {
+              "day": "WED",
+              "period": "P8",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P9",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P10",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "TC2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P13",
+              "slot": "TCC2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "C2",
+            "TC2",
+            "TCC2"
+          ],
+          "color": "red",
+          "deduction_category": "Highly Qualified Scholar / Strict Veteran"
+        },
+        {
+          "name": "SENTHIL KUMAR A M",
+          "theory": "C2+TC2+TCC2",
+          "lab": "",
+          "fac_id": 52349,
+          "occupied": [
+            {
+              "day": "WED",
+              "period": "P8",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P9",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P10",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "TC2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P13",
+              "slot": "TCC2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "C2",
+            "TC2",
+            "TCC2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "YOGESH C",
+          "theory": "C2+TC2+TCC2",
+          "lab": "",
+          "fac_id": 52353,
+          "occupied": [
+            {
+              "day": "WED",
+              "period": "P8",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P9",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P10",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "TC2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P13",
+              "slot": "TCC2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "C2",
+            "TC2",
+            "TCC2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "MANIKANDAN P",
+          "theory": "C2+TC2+TCC2",
+          "lab": "",
+          "fac_id": 53619,
+          "occupied": [
+            {
+              "day": "WED",
+              "period": "P8",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P9",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P10",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "TC2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P13",
+              "slot": "TCC2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "C2",
+            "TC2",
+            "TCC2"
+          ],
+          "color": "green",
+          "deduction_category": "Early-Career Academic"
+        },
+        {
+          "name": "BHULAKSHMI BONTHU",
+          "theory": "C2+TC2+TCC2",
+          "lab": "",
+          "fac_id": 54776,
+          "occupied": [
+            {
+              "day": "WED",
+              "period": "P8",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "FRI",
+              "period": "P9",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "MON",
+              "period": "P10",
+              "slot": "C2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "TC2",
+              "kind": "theory"
+            },
+            {
+              "day": "THU",
+              "period": "P13",
+              "slot": "TCC2",
+              "kind": "theory"
+            }
+          ],
+          "all_slots": [
+            "C2",
+            "TC2",
+            "TCC2"
+          ],
+          "color": "yellow",
+          "deduction_category": "Balanced Academic"
+        }
+      ]
+    },
+    "BAHSM100": {
+      "code": "BAHSM100",
+      "title": "HSM Elective",
+      "category": "HSM",
+      "type": "slot_only",
+      "options": [
+        {
+          "label": "Option A: G1 + TG1",
+          "slots": "G1+TG1",
+          "occupied": [
+            {
+              "day": "TUE",
+              "period": "P4",
+              "slot": "G1",
+              "kind": "slot"
+            },
+            {
+              "day": "THU",
+              "period": "P5",
+              "slot": "G1",
+              "kind": "slot"
+            },
+            {
+              "day": "FRI",
+              "period": "P6",
+              "slot": "G1",
+              "kind": "slot"
+            },
+            {
+              "day": "WED",
+              "period": "P6",
+              "slot": "TG1",
+              "kind": "slot"
+            }
+          ],
+          "all_slots": [
+            "G1",
+            "TG1"
+          ]
+        },
+        {
+          "label": "Option B: G2 + TG2",
+          "slots": "G2+TG2",
+          "occupied": [
+            {
+              "day": "TUE",
+              "period": "P10",
+              "slot": "G2",
+              "kind": "slot"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "G2",
+              "kind": "slot"
+            },
+            {
+              "day": "FRI",
+              "period": "P12",
+              "slot": "G2",
+              "kind": "slot"
+            },
+            {
+              "day": "WED",
+              "period": "P13",
+              "slot": "TG2",
+              "kind": "slot"
+            }
+          ],
+          "all_slots": [
+            "G2",
+            "TG2"
+          ]
+        }
+      ]
+    },
+    "BASTS101": {
+      "code": "BASTS101",
+      "title": "Qualitative and Quantitative Skills Practice I",
+      "category": "STS",
+      "type": "slot_only",
+      "options": [
+        {
+          "label": "Option A: F1 + TF1",
+          "slots": "F1+TF1",
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P4",
+              "slot": "F1",
+              "kind": "slot"
+            },
+            {
+              "day": "WED",
+              "period": "P5",
+              "slot": "F1",
+              "kind": "slot"
+            },
+            {
+              "day": "THU",
+              "period": "P6",
+              "slot": "F1",
+              "kind": "slot"
+            },
+            {
+              "day": "TUE",
+              "period": "P6",
+              "slot": "TF1",
+              "kind": "slot"
+            }
+          ],
+          "all_slots": [
+            "F1",
+            "TF1"
+          ]
+        },
+        {
+          "label": "Option B: F2 + TF2",
+          "slots": "F2+TF2",
+          "occupied": [
+            {
+              "day": "MON",
+              "period": "P9",
+              "slot": "F2",
+              "kind": "slot"
+            },
+            {
+              "day": "WED",
+              "period": "P10",
+              "slot": "F2",
+              "kind": "slot"
+            },
+            {
+              "day": "THU",
+              "period": "P11",
+              "slot": "F2",
+              "kind": "slot"
+            },
+            {
+              "day": "TUE",
+              "period": "P13",
+              "slot": "TF2",
+              "kind": "slot"
+            }
+          ],
+          "all_slots": [
+            "F2",
+            "TF2"
+          ]
+        }
+      ]
+    }
+  },
+  "periodTimes": {
+    "P1": {
+      "start": "08:00",
+      "end": "08:50",
+      "label": "8:00-8:50"
+    },
+    "P2": {
+      "start": "08:55",
+      "end": "09:45",
+      "label": "8:55-9:45"
+    },
+    "P3": {
+      "start": "09:50",
+      "end": "10:40",
+      "label": "9:50-10:40"
+    },
+    "P4": {
+      "start": "10:45",
+      "end": "11:35",
+      "label": "10:45-11:35"
+    },
+    "P5": {
+      "start": "11:40",
+      "end": "12:30",
+      "label": "11:40-12:30"
+    },
+    "P6": {
+      "start": "12:35",
+      "end": "13:25",
+      "label": "12:35-1:25"
+    },
+    "P7": {
+      "start": "13:30",
+      "end": "14:00",
+      "label": "LUNCH",
+      "is_lunch": true
+    },
+    "P8": {
+      "start": "14:00",
+      "end": "14:50",
+      "label": "2:00-2:50"
+    },
+    "P9": {
+      "start": "14:55",
+      "end": "15:45",
+      "label": "2:55-3:45"
+    },
+    "P10": {
+      "start": "15:50",
+      "end": "16:40",
+      "label": "3:50-4:40"
+    },
+    "P11": {
+      "start": "16:45",
+      "end": "17:35",
+      "label": "4:45-5:35"
+    },
+    "P12": {
+      "start": "17:40",
+      "end": "18:30",
+      "label": "5:40-6:30"
+    },
+    "P13": {
+      "start": "18:35",
+      "end": "19:25",
+      "label": "6:35-7:25"
+    }
+  },
+  "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+  ]
+}
